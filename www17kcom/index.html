@@ -1,0 +1,965 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>www17kcom官网_17K小说网官方入口_在线阅读与创作平台</title>
+<meta name="description" content="www17kcom官网是17K小说网官方入口，提供海量原创小说在线阅读、作者创作后台、新书榜单与书友社区，覆盖玄幻、都市、悬疑等热门题材。">
+<meta name="keywords" content="www17kcom官网,17K小说网,网络小说,在线阅读,原创文学,小说网官网">
+<meta name="author" content="17K小说网">
+<meta property="og:title" content="www17kcom官网 - 17K小说网官方入口">
+<meta property="og:description" content="海量原创小说在线阅读与创作平台，覆盖玄幻、都市、悬疑、历史等多类题材。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.17k.com/">
+<style>
+:root{
+  --brand:#1d4ed8;
+  --brand-dark:#17398f;
+  --brand-soft:#e8effd;
+  --accent:#f59e0b;
+  --accent-soft:#fff4dc;
+  --ink:#16213a;
+  --ink-soft:#4c5a76;
+  --line:#d9e1f0;
+  --bg:#f4f7fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(23,57,143,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-dark);text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* ---------- 顶栏 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{
+  display:flex;align-items:center;gap:1.2rem;
+  padding:.7rem 0;
+}
+.brand{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;
+  color:var(--ink);
+  flex-shrink:0;
+}
+.brand:hover{text-decoration:none;color:var(--brand);}
+.brand-mark{
+  width:2.3rem;height:2.3rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#3b82f6);
+  color:#fff;display:grid;place-items:center;
+  font-size:.85rem;font-weight:800;letter-spacing:.02em;
+}
+.nav{display:flex;gap:.9rem;flex-wrap:wrap;align-items:center;}
+.nav a{
+  color:var(--ink-soft);font-size:.93rem;padding:.35rem .1rem;
+  border-bottom:2px solid transparent;font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-color:var(--brand);text-decoration:none;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .5rem .3rem .9rem;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;
+  font-size:.9rem;color:var(--ink);width:11rem;font-family:inherit;
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;
+  border-radius:999px;padding:.32rem .85rem;font-size:.85rem;
+  cursor:pointer;font-family:inherit;font-weight:600;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.4rem .6rem;cursor:pointer;font-size:1.05rem;color:var(--ink);
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:
+    radial-gradient(1100px 460px at 82% 8%,rgba(245,158,11,.18),transparent 62%),
+    linear-gradient(160deg,#1d4ed8 0%,#1b3b9c 55%,#162761 100%);
+  color:#fff;
+  padding:3.4rem 0 3.8rem;
+  position:relative;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:220px;
+  background:radial-gradient(closest-side,rgba(255,255,255,.15),transparent);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  position:relative;z-index:2;
+}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.28);
+  padding:.25rem .8rem;border-radius:999px;
+  font-size:.8rem;letter-spacing:.08em;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;margin:.2rem 0 .9rem;font-weight:800;
+}
+.hero p{
+  color:rgba(255,255,255,.88);font-size:1rem;max-width:38rem;margin:0 0 1.5rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.94rem;cursor:pointer;border:none;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#20160a;}
+.btn-primary:hover{background:#ffb020;transform:translateY(-2px);box-shadow:0 8px 20px rgba(245,158,11,.35);text-decoration:none;color:#20160a;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:2rem;
+}
+.stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:12px;padding:.8rem .9rem;
+}
+.stat b{display:block;font-size:1.25rem;font-weight:800;color:#fff;}
+.stat span{font-size:.78rem;color:rgba(255,255,255,.78);}
+
+.hero-card{
+  background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:18px;padding:1.2rem;
+  backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#fff;font-weight:700;}
+.hero-rank{list-style:none;margin:0;padding:0;}
+.hero-rank li{
+  display:flex;gap:.7rem;align-items:center;
+  padding:.5rem 0;border-bottom:1px dashed rgba(255,255,255,.18);
+  font-size:.9rem;color:rgba(255,255,255,.92);
+}
+.hero-rank li:last-child{border-bottom:none;}
+.hero-rank em{
+  font-style:normal;width:1.5rem;height:1.5rem;border-radius:6px;
+  background:rgba(255,255,255,.2);color:#fff;font-size:.78rem;
+  display:grid;place-items:center;font-weight:700;flex-shrink:0;
+}
+.hero-rank li:first-child em{background:var(--accent);color:#20160a;}
+
+/* ---------- 通用 section ---------- */
+section{padding:3.2rem 0;}
+.section-head{margin-bottom:1.6rem;}
+.section-head .kicker{
+  color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:.14em;
+  text-transform:uppercase;display:block;margin-bottom:.35rem;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;font-weight:800;letter-spacing:.01em;
+}
+.section-head p{color:var(--ink-soft);margin:0;max-width:46rem;font-size:.96rem;}
+
+/* ---------- 介绍 ---------- */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start;}
+.about-text p{color:var(--ink-soft);margin:0 0 1rem;}
+.about-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.about-figure figcaption{
+  padding:.7rem .9rem;font-size:.82rem;color:var(--ink-soft);background:#fff;
+}
+.pill-list{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 0;padding:0;list-style:none;}
+.pill-list li{
+  background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:999px;padding:.3rem .85rem;font-size:.82rem;font-weight:600;
+}
+
+/* ---------- 分类筛选 ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.38rem 1rem;font-size:.86rem;cursor:pointer;
+  font-family:inherit;font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-note{margin-left:auto;font-size:.82rem;color:var(--ink-soft);}
+
+.book-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem;
+}
+.book-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.book-card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(23,57,143,.16);border-color:#b9caf3;}
+.book-card figure{margin:0;position:relative;aspect-ratio:16/9;overflow:hidden;background:#e7edfb;}
+.book-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .45s;}
+.book-card:hover figure img{transform:scale(1.05);}
+.book-tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(22,33,58,.82);
+  color:#fff;font-size:.72rem;padding:.18rem .6rem;border-radius:999px;font-weight:600;
+}
+.book-body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.book-body h3{font-size:1.02rem;margin:0;font-weight:700;}
+.book-body p{margin:0;font-size:.87rem;color:var(--ink-soft);flex:1;}
+.book-meta{font-size:.8rem;color:var(--ink-soft);display:flex;gap:.9rem;flex-wrap:wrap;}
+.card-actions{display:flex;gap:.5rem;margin-top:.5rem;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:8px;padding:.32rem .65rem;font-size:.8rem;cursor:pointer;
+  font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);}
+.icon-btn.liked{background:#fee2e2;border-color:#fca5a5;color:#b91c1c;}
+.icon-btn.saved{background:var(--accent-soft);border-color:#fcd34d;color:#92400e;}
+
+/* ---------- 数据 ---------- */
+.data-section{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.data-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.data-card{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;text-align:center;
+}
+.data-card b{display:block;font-size:1.6rem;font-weight:800;color:var(--brand);line-height:1.2;}
+.data-card span{font-size:.86rem;color:var(--ink-soft);}
+
+/* ---------- 作者 / 创作 ---------- */
+.author-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;}
+.author-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .2s,border-color .2s;
+}
+.author-card:hover{transform:translateY(-4px);border-color:#b9caf3;}
+.author-head{display:flex;align-items:center;gap:.8rem;margin-bottom:.7rem;}
+.avatar{
+  width:3rem;height:3rem;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-dark);display:grid;place-items:center;font-weight:800;flex-shrink:0;
+}
+.author-head h3{margin:0;font-size:1rem;}
+.author-head span{font-size:.8rem;color:var(--ink-soft);}
+.author-card p{margin:0 0 .8rem;font-size:.89rem;color:var(--ink-soft);}
+.link-btn{
+  background:none;border:none;padding:0;color:var(--brand);font-weight:700;
+  cursor:pointer;font-size:.86rem;font-family:inherit;
+}
+.link-btn:hover{text-decoration:underline;}
+
+/* ---------- 资讯 ---------- */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.news-date{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.05em;}
+.news-item h3{margin:0;font-size:1.02rem;}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+.news-item .link-btn{margin-top:.3rem;}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.7rem;max-width:56rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .arrow{transition:transform .25s;font-size:.8rem;color:var(--brand);}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--ink-soft);font-size:.9rem;
+}
+.faq-item.open .faq-a{max-height:16rem;padding:0 1.1rem 1rem;}
+
+/* ---------- 页脚 ---------- */
+footer{
+  background:#14224a;color:rgba(255,255,255,.8);padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.footer-brand{font-weight:800;color:#fff;font-size:1.05rem;margin-bottom:.6rem;}
+footer p{font-size:.87rem;margin:0 0 .6rem;color:rgba(255,255,255,.72);}
+.footer-col h3{font-size:.92rem;color:#fff;margin:0 0 .7rem;font-weight:700;}
+.footer-col ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.footer-col a{color:rgba(255,255,255,.75);font-size:.86rem;}
+.footer-col a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:rgba(255,255,255,.55);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ---------- 弹窗 & Toast ---------- */
+.modal{
+  position:fixed;inset:0;background:rgba(15,23,42,.55);z-index:120;
+  display:none;place-items:center;padding:1.2rem;
+}
+.modal.show{display:grid;}
+.modal-panel{
+  background:#fff;border-radius:16px;max-width:26rem;width:100%;
+  padding:1.5rem;box-shadow:0 20px 50px rgba(2,6,23,.35);position:relative;
+}
+.modal-panel h3{margin:0 0 .6rem;font-size:1.1rem;}
+.modal-panel p{margin:0 0 1rem;color:var(--ink-soft);font-size:.9rem;}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:none;background:var(--bg);
+  width:2rem;height:2rem;border-radius:50%;cursor:pointer;color:var(--ink-soft);
+  font-size:1rem;font-family:inherit;
+}
+.modal-close:hover{background:var(--brand-soft);color:var(--brand);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:all .3s;z-index:150;
+  box-shadow:0 10px 26px rgba(2,6,23,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:none;background:var(--brand);color:#fff;
+  cursor:pointer;font-size:1rem;box-shadow:0 8px 22px rgba(29,78,216,.35);
+  opacity:0;pointer-events:none;transition:all .3s;z-index:100;font-family:inherit;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .about-grid{grid-template-columns:1fr;}
+  .data-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;margin-left:auto;}
+  .nav{
+    display:none;flex-direction:column;align-items:flex-start;gap:.2rem;
+    width:100%;padding:.6rem 0 .9rem;border-top:1px solid var(--line);margin-top:.5rem;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.5rem 0;width:100%;}
+  .search-box{margin-left:0;width:100%;order:3;}
+  .search-box input{width:100%;}
+  .topbar-inner{flex-wrap:wrap;position:relative;}
+  .hero{padding:2.4rem 0 2.8rem;}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem;}
+  .data-grid{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .filter-note{margin-left:0;}
+}
+@media (max-width:480px){
+  .book-grid{grid-template-columns:1fr;}
+  .data-grid{grid-template-columns:1fr;}
+  .btn{width:100%;text-align:center;}
+  .hero-actions{flex-direction:column;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top" aria-label="www17kcom官网 首页">
+      <span class="brand-mark" aria-hidden="true">17K</span>
+      <span>www17kcom官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="页面内导航">
+      <a href="#intro">平台介绍</a>
+      <a href="#books">热门书单</a>
+      <a href="#scale">阅读数据</a>
+      <a href="#authors">作者与创作</a>
+      <a href="#news">书站资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="search-box" role="search">
+      <input type="search" id="searchInput" placeholder="搜索书名或题材，如 玄幻" aria-label="搜索小说或题材">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">17K小说网 · 官方站点入口</span>
+        <h1 id="hero-title">www17kcom官网：海量原创小说的在线阅读与创作平台</h1>
+        <p>从都市纵横到玄幻封神，从悬疑推理到历史权谋，www17kcom官网汇聚数十万部原创作品。读者可以在线追更、收藏书架、参与书评讨论；作者可以登记作品、查看数据、领取创作激励，让好故事被更多人看见。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#books">浏览热门书单</a>
+          <a class="btn btn-ghost" href="#authors">进入作者中心</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>38万+</b><span>在架原创作品</span></div>
+          <div class="stat"><b>2100万</b><span>注册读者账号</span></div>
+          <div class="stat"><b>日更 900万</b><span>字日均更新量</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周热读榜">
+        <h2>本周热读榜 · 实时更新</h2>
+        <ol class="hero-rank">
+          <li><em>1</em>长夜执笔人 · 都市悬疑</li>
+          <li><em>2</em>沧溟剑诀 · 玄幻修真</li>
+          <li><em>3</em>第七个钟点 · 推理谍战</li>
+          <li><em>4</em>山河旧账 · 历史权谋</li>
+          <li><em>5</em>半熟人生 · 现实题材</li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Platform Introduction</span>
+        <h2 id="intro-title">一个更懂读者与作者的原创文学站点</h2>
+        <p>www17kcom官网坚持原创优先，围绕阅读体验、创作工具和社区氛围三条主线持续打磨，让阅读变得流畅，让写作变得简单。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>作为中文网络文学领域的老牌站点，www17kcom官网从最初的论坛形态一路成长为集在线阅读、作品签约、数据反馈与版权合作为一体的综合平台。站内作品覆盖玄幻、仙侠、都市、悬疑、历史、现实、轻小说等十余个一级分类，每个分类下再细分出上百个标签，读者可以按题材、字数、更新频率、完结状态自由筛选，快速找到真正对胃口的那一本。</p>
+          <p>阅读端强调“零打断”：章节之间无缝衔接，字号、行距、背景色可自由调节，夜间模式默认采用低蓝光暖色方案。书架同步功能会把阅读进度保存在账号中，换设备打开依旧停留在此前读到的段落，追变更省心。书评区与讨论楼则鼓励读者留下真实感受，避免无意义灌水。</p>
+          <p>作者端提供数据化创作辅助：章节发布后可查看点击、收藏、评论、完读率的变化曲线，帮助作者判断节奏是否拖沓、人物是否立得住。新手作者还能领取新手写作手册与编辑一对一答疑，把“没写过”变成“敢开始”。</p>
+          <ul class="pill-list">
+            <li>原创优先</li>
+            <li>正版阅读</li>
+            <li>多端同步</li>
+            <li>作品数据看板</li>
+            <li>书友社区</li>
+            <li>签约与分成</li>
+          </ul>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=70" alt="www17kcom官网在线阅读界面示意：书架与章节列表" loading="lazy" width="900" height="560">
+          <figcaption>www17kcom官网阅读界面示意 · 书架、章节列表与评论互动</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="books" aria-labelledby="books-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Curated Reading List</span>
+        <h2 id="books-title">按题材挑选：本周值得打开的六本书</h2>
+        <p>点击下方标签筛选题材，或在上方搜索框输入书名关键字即时过滤。每本书都标注了更新状态与读者的点赞、收藏数据。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="题材筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="玄幻" type="button">玄幻仙侠</button>
+        <button class="chip" data-filter="都市" type="button">都市现实</button>
+        <button class="chip" data-filter="悬疑" type="button">悬疑推理</button>
+        <button class="chip" data-filter="历史" type="button">历史权谋</button>
+        <span class="filter-note" id="filterNote">共 6 部作品</span>
+      </div>
+
+      <div class="book-grid" id="bookGrid">
+        <article class="book-card" data-cat="玄幻" data-title="沧溟剑诀 玄幻修真">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=640&q=70" alt="玄幻小说《沧溟剑诀》封面意境图：云海之上的山峰" loading="lazy" width="640" height="360">
+            <span class="book-tag">玄幻</span>
+          </figure>
+          <div class="book-body">
+            <h3>沧溟剑诀</h3>
+            <p>少年在废矿深处拾得半截断剑，从此卷入三千年前那场未说完的剑道公案。师徒关系与门派倾轧交织，爽点与成长线并行。</p>
+            <div class="book-meta"><span>连载中</span><span>已更 286 章</span><span>日更 6000 字</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1280">赞 <span class="num">1280</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="都市" data-title="长夜执笔人 都市悬疑">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=640&q=70" alt="都市题材小说《长夜执笔人》封面意境图：夜晚城市灯光" loading="lazy" width="640" height="360">
+            <span class="book-tag">都市</span>
+          </figure>
+          <div class="book-body">
+            <h3>长夜执笔人</h3>
+            <p>一个靠写稿维生的普通人，在深夜接到一封没有署名的委托，随手记下的细节竟与几桩旧案严丝合缝。节奏紧凑，反转克制。</p>
+            <div class="book-meta"><span>连载中</span><span>已更 174 章</span><span>周更 5 次</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="962">赞 <span class="num">962</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="悬疑" data-title="第七个钟点 悬疑谍战">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=640&q=70" alt="悬疑推理小说《第七个钟点》封面意境图：钟表与暗色光影" loading="lazy" width="640" height="360">
+            <span class="book-tag">悬疑</span>
+          </figure>
+          <div class="book-body">
+            <h3>第七个钟点</h3>
+            <p>一座老城，一方停摆的钟，一条每隔七日出现的匿名线索，把三个互不相识的人拉进同一场追索。细节伏笔扎实，适合细读。</p>
+            <div class="book-meta"><span>已完结</span><span>共 142 章</span><span>评分 9.1</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1547">赞 <span class="num">1547</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="历史" data-title="山河旧账 历史权谋">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=640&q=70" alt="历史权谋小说《山河旧账》封面意境图：古城墙与远山" loading="lazy" width="640" height="360">
+            <span class="book-tag">历史</span>
+          </figure>
+          <div class="book-body">
+            <h3>山河旧账</h3>
+            <p>一册旧年账本牵出地方盐政的层层亏空，小吏在朝堂与市井之间反复周旋。制度细节考据感强，人物动机不脸谱化。</p>
+            <div class="book-meta"><span>连载中</span><span>已更 233 章</span><span>日更 5000 字</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="845">赞 <span class="num">845</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="都市" data-title="半熟人生 现实题材">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=640&q=70" alt="现实题材小说《半熟人生》封面意境图：桌面笔记本与咖啡" loading="lazy" width="640" height="360">
+            <span class="book-tag">都市</span>
+          </figure>
+          <div class="book-body">
+            <h3>半熟人生</h3>
+            <p>三十岁出头的三个人，各自卡在职业与家庭的分岔口。没有大开大合，只有日常里反复的抉择，读完让人想给老朋友打个电话。</p>
+            <div class="book-meta"><span>已完结</span><span>共 98 章</span><span>评分 8.8</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="712">赞 <span class="num">712</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="玄幻" data-title="灵渊纪 玄幻仙侠">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=640&q=70" alt="玄幻小说《灵渊纪》封面意境图：林间光柱与雾气" loading="lazy" width="640" height="360">
+            <span class="book-tag">玄幻</span>
+          </figure>
+          <div class="book-body">
+            <h3>灵渊纪</h3>
+            <p>灵气枯竭之后，修行者改以记忆为代价换取力量。主角的选择牵动整片大陆的秩序，世界观设定完整，伏笔回收干净。</p>
+            <div class="book-meta"><span>连载中</span><span>已更 315 章</span><span>周更 6 次</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1103">赞 <span class="num">1103</span></button>
+              <button class="icon-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="data-section" id="scale" aria-labelledby="scale-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Reading Scale</span>
+        <h2 id="scale-title">www17kcom官网的阅读全景</h2>
+        <p>数据反映站点在作品供给、读者活跃与创作者扶持上的整体规模，也是判断一个原创文学平台是否可靠的重要参考。</p>
+      </div>
+      <div class="data-grid">
+        <div class="data-card"><b>38万+</b><span>在架原创作品总量</span></div>
+        <div class="data-card"><b>2100万</b><span>累计注册读者</span></div>
+        <div class="data-card"><b>4.6小时</b><span>人均单日阅读时长</span></div>
+        <div class="data-card"><b>12类</b><span>一级题材分类数</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="authors" aria-labelledby="authors-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Authors &amp; Creation</span>
+        <h2 id="authors-title">作者与创作支持：从第一行字到第一个读者</h2>
+        <p>www17kcom官网为签约作者与新人写手准备了分层扶持机制，点击卡片下方链接可查看对应说明。</p>
+      </div>
+      <div class="author-grid">
+        <article class="author-card">
+          <div class="author-head">
+            <span class="avatar" aria-hidden="true">青</span>
+            <div>
+              <h3>青砚</h3>
+              <span>玄幻 · 连载六年</span>
+            </div>
+          </div>
+          <p>擅长构建庞大但清晰的世界体系，代表作《灵渊纪》长期位居玄幻分类前列。她认为写作的关键不在设定堆砌，而在“读者能不能记住第一个转折”。</p>
+          <button class="link-btn author-more" type="button" data-name="青砚" data-desc="玄幻分类签约作者，擅长世界观搭建与伏笔回收。在www17kcom官网连载作品四年，从未断更。">查看作者说明</button>
+        </article>
+
+        <article class="author-card">
+          <div class="author-head">
+            <span class="avatar" aria-hidden="true">夜</span>
+            <div>
+              <h3>夜归人</h3>
+              <span>都市悬疑 · 三本完结</span>
+            </div>
+          </div>
+          <p>本职是纪实编辑，写作时习惯先画出时间线再动笔。《长夜执笔人》的节奏感来自他逐章删减的习惯，每章结尾只留一个必须回答的问题。</p>
+          <button class="link-btn author-more" type="button" data-name="夜归人" data-desc="都市悬疑作者，擅长短句推进与信息差叙事，作品适合通勤时段分段阅读。">查看作者说明</button>
+        </article>
+
+        <article class="author-card">
+          <div class="author-head">
+            <span class="avatar" aria-hidden="true">舟</span>
+            <div>
+              <h3>一舟</h3>
+              <span>历史权谋 · 考据派</span>
+            </div>
+          </div>
+          <p>为写《山河旧账》翻阅了大量地方志与旧档案，连书吏的日常作息都力求可信。她说历史题材最难的是让人物别像现代人穿着古装说话。</p>
+          <button class="link-btn author-more" type="button" data-name="一舟" data-desc="历史题材作者，重视制度与生活细节的还原，作品在书评区常引发关于考据的讨论。">查看作者说明</button>
+        </article>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-soft);font-size:.9rem;">想把自己的故事放到 www17kcom官网？只需注册账号、创建作品、上传前三章，编辑会在七个工作日内给出反馈。新人作者还可申请写作诊断，逐章标注节奏与人物问题。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Site News</span>
+        <h2 id="news-title">书站资讯与阅读活动</h2>
+        <p>与关键词相关的站内动态，涵盖功能升级、活动节点与创作扶持计划。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <span class="news-date">2026-11-28</span>
+          <h3>阅读器夜间模式完成改版</h3>
+          <p>优化低蓝光暖色方案，新增三档字号与行距记忆，章节切换时不再闪烁。读者反馈的“长时间阅读眼睛发涩”问题已基本解决。</p>
+          <button class="link-btn copy-link" type="button" data-url="https://www.17k.com/">复制文章链接</button>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-19</span>
+          <h3>“冬日长更计划”开启</h3>
+          <p>面向连载作者，连续三十天日更不中断即可参与激励，同时开放读者助力通道，读者的一条有效书评会被计入助力值。</p>
+          <button class="link-btn copy-link" type="button" data-url="https://www.17k.com/">复制文章链接</button>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-06</span>
+          <h3>书评区新增“细读”标签</h3>
+          <p>读者可为长评打上“细读”标记，作者可在后台优先查看此类反馈，帮助判断人物动机与情节逻辑是否成立。</p>
+          <button class="link-btn copy-link" type="button" data-url="https://www.17k.com/">复制文章链接</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于 www17kcom官网 的常见问题</h2>
+        <p>以下问题来自读者与作者最常提出的咨询，点击展开查看说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">www17kcom官网的搜索能按题材筛选吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>可以。页面顶部的搜索框支持书名与题材关键字即时过滤，下方书单区域还提供玄幻、都市、悬疑、历史等标签按钮，两者可以配合使用，快速缩小范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">阅读进度会在不同设备之间同步吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>会同步。登录账号后，书架、章节进度、字号与背景设置都会保存在云端，在手机与电脑上打开同一部作品时可以接着读，不必重新查找章节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新人作者提交通道需要准备什么？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>注册账号后创建作品，填写书名、简介、题材标签，并上传正文前三章即可进入审核流程。编辑通常在七个工作日内给出反馈，反馈内容会包含节奏建议与后续写作方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">书评区的反馈对作者有用吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>书评是作者调整写作的重要依据。带有“细读”标签的长评会被优先呈现，作者后台也能看到评论的情感倾向与关键词分布，方便判断人物是否立得住。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">www17kcom官网</div>
+        <p>17K小说网官方入口，专注原创小说在线阅读与作者创作支持，覆盖玄幻、都市、悬疑、历史等主要题材。</p>
+        <p>内容仅供阅读与交流，版权归原作者所有。</p>
+      </div>
+      <div class="footer-col">
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">平台介绍</a></li>
+          <li><a href="#books">热门书单</a></li>
+          <li><a href="#scale">阅读数据</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#books">题材筛选</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">站内资讯</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>作者支持</h3>
+        <ul>
+          <li><a href="#authors">作者中心</a></li>
+          <li><a href="#authors">新人写作指导</a></li>
+          <li><a href="#news">长更激励计划</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 www17kcom官网 · 17K小说网 版权所有</span>
+      <span>更新时间：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody">内容说明</p>
+    <button class="btn btn-primary" id="modalOk" type="button">知道了</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"www17kcom官网",
+  "alternateName":"17K小说网",
+  "url":"https://www.17k.com/",
+  "description":"www17kcom官网是17K小说网官方入口，提供海量原创小说在线阅读、榜单推荐与作者创作支持。",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.17k.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"17K小说网",
+    "url":"https://www.17k.com/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  if(navToggle){
+    navToggle.addEventListener('click',function(){
+      var open=mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* Toast */
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 题材筛选 + 搜索前端过滤 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.book-card'));
+  var filterNote=document.getElementById('filterNote');
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var title=(card.getAttribute('data-title')||'').toLowerCase();
+      var okCat=(activeCat==='all'||cat===activeCat);
+      var okKw=(kw===''||title.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    filterNote.textContent='共 '+visible+' 部作品';
+    if(visible===0){
+      filterNote.textContent='没有匹配的作品，换个关键字试试';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeCat=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    applyFilter();
+    if((searchInput.value||'').trim()!==''){
+      var visible=cards.filter(function(c){return c.style.display!=='none';}).length;
+      showToast(visible>0?('找到 '+visible+' 部相关作品'):'未找到匹配作品，请尝试其他关键字');
+    }
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keyup',function(e){
+    if(e.key==='Enter'){doSearch();}
+    else{applyFilter();}
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  Array.prototype.slice.call(document.querySelectorAll('.like-btn')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      var cur=parseInt(num.textContent,10)||base;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        num.textContent=cur-1;
+      }else{
+        btn.classList.add('liked');
+        num.textContent=cur+1;
+        showToast('已点赞，感谢你的喜欢');
+      }
+    });
+  });
+
+  /* 收藏 */
+  Array.prototype.slice.call(document.querySelectorAll('.save-btn')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入书架收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 弹窗 */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  var modalClose=document.getElementById('modalClose');
+  var modalOk=document.getElementById('modalOk');
+  function openModal(title,body){
+    modalTitle.textContent=title;
+    modalBody.textContent=body;
+    modal.classList.add('show');
+    modalOk.focus();
+  }
+  function closeModal(){modal.classList.remove('show');}
+  modalClose.addEventListener('click',closeModal);
+  modalOk.addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal) closeModal();});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&modal.classList.contains('show')) closeModal();
+  });
+
+  /* 作者说明弹窗 */
+  Array.prototype.slice.call(document.querySelectorAll('.author-more')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      openModal(btn.getAttribute('data-name')+' · 作者说明', btn.getAttribute('data-desc'));
+    });
+  });
+
+  /* 复制链接 */
+  Array.prototype.slice.call(document.querySelectorAll('.copy-link')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=btn.getAttribute('data-url')||location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      }else{
+        var tmp=document.createElement('textarea');
+        tmp.value=url;
+        document.body.appendChild(tmp);
+        tmp.select();
+        try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+        catch(err){showToast('复制失败，请手动复制地址');}
+        document.body.removeChild(tmp);
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
